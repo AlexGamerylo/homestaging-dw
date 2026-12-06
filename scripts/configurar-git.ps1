@@ -1,4 +1,4 @@
-# Configura Git para este proyecto. Ejecutar desde la carpeta homestaging-dw:
+﻿# Configura Git para este proyecto. Ejecutar desde la carpeta homestaging-dw:
 #   powershell -ExecutionPolicy Bypass -File scripts/configurar-git.ps1 -Nombre "Tu Nombre" -Correo "tu@correo.com" -Repo "https://github.com/USUARIO/homestaging-dw.git"
 param(
     [Parameter(Mandatory = $true)][string]$Nombre,

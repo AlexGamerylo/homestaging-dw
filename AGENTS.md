@@ -70,6 +70,18 @@ solo que el proyecto quede hecho.
   **dentro de su propia carpeta** (por ejemplo `04-app/dev/`) y sigue avanzando.
 - Si hay que cambiar el contrato, ayúdale a redactar un *issue* corto para Jeremy.
 
+### Lo que se entrega a la docente
+
+Al final se genera un repositorio de entrega aparte, solo con el resultado (ver
+`entrega/README.md`). Pasan las carpetas `01-oltp/` a `05-documentacion/` (sin `dev/`) y el
+registro diario; no pasan este archivo, `docs/` ni las `INSTRUCCIONES.md`. Por eso:
+
+- En los archivos entregables (README de carpetas, comentarios en SQL y código, documentos,
+  registro diario) **no menciones a la IA, a este archivo ni a las instrucciones**. Escribe
+  comentarios técnicos normales.
+- Datos y tablas de prueba siempre en una carpeta `dev/`.
+- Nada de contraseñas en `.ktr`, `.kjb` ni en el código.
+
 ### Commits
 
 - Mensajes cortos, en español, en minúsculas, una línea de máximo 72 caracteres:

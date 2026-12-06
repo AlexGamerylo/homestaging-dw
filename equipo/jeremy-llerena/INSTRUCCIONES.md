@@ -14,6 +14,7 @@ punta a punta al final.
 
 - `04-app/` (todo)
 - `docs/03_contrato_de_datos.md` (solo tú lo actualizas, cuando el grupo acuerda un cambio)
+- `entrega/` y `scripts/ejecutar_todo.ps1`
 - `05-documentacion/secciones/06_app_Llerena.docx`
 - `05-documentacion/capturas/jeremy/`
 - `equipo/jeremy-llerena/bitacora.md`
@@ -26,6 +27,8 @@ punta a punta al final.
 - [ ] `04-app/README.md` (cómo instalar y ejecutar)
 - [ ] `04-app/.env.example`
 - [ ] Prueba de integración de punta a punta documentada
+- [ ] `scripts/ejecutar_todo.ps1` (ejecuta todo en orden: OLTP, DW, ETL, esquema `bi`)
+- [ ] Repositorio de entrega generado y subido (`entrega/README.md`)
 - [ ] Sección del documento: guía de la interfaz (captura de cada vista y explicación de cada KPI)
 - [ ] Presentación final
 - [ ] Tu bitácora final
@@ -88,7 +91,10 @@ el tiempo), slice (un año), dice (varios filtros a la vez).
     cada falla como issue para su dueño.
 13. Tu sección: una captura por pantalla, qué pregunta de negocio responde cada KPI, cómo se
     calcula (con la consulta SQL) y cómo se usan los filtros.
-14. Presentación final y tu bitácora.
+14. **Repositorio de entrega**: completa `entrega/README_ENTREGA.md`, genera la entrega sin
+    subir, revisa los avisos, pasa el `mapa_commits_entrega.tsv` al grupo para sus bitácoras y
+    súbela (pasos en `entrega/README.md`).
+15. Presentación final y tu bitácora.
 
 ## 6. Avanzar sin esperar a nadie
 
@@ -103,7 +109,8 @@ sentido.
 3. Proteger `main`: que solo se pueda cambiar por pull request.
 4. Crear la etiqueta `contrato` para los issues de cambios al contrato.
 5. Revisar cada pull request: que solo toque las carpetas de su dueño, que no traiga
-   contraseñas y que los mensajes de commit sean cortos.
+   contraseñas, que los mensajes de commit sean cortos y que los archivos entregables no
+   mencionen a la IA. Puedes generar la entrega sin subir en cualquier momento para revisar.
 6. Después de integrar, avisar al grupo para que hagan `git merge origin/main` en su rama.
 
 ## 8. Capturas que vas a necesitar

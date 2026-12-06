@@ -46,6 +46,11 @@ Cada uno tiene sus instrucciones completas en `equipo/<su-nombre>/INSTRUCCIONES.
 | [docs/06_guia_bitacora.md](docs/06_guia_bitacora.md) | Registro diario y bitácora final de 5 páginas |
 | [docs/07_herramientas.md](docs/07_herramientas.md) | Qué instalar y cómo |
 | [docs/08_temas_del_curso.md](docs/08_temas_del_curso.md) | Qué vimos en BD I y BD II y dónde se usa en el proyecto |
+| [entrega/README.md](entrega/README.md) | Cómo se genera el repositorio que ve la docente (solo el resultado) |
+
+> Este es el repositorio de **trabajo** del grupo. La docente recibe otro, generado al final
+> solo con el resultado (ver `entrega/README.md`). Por eso en los archivos entregables no se
+> menciona a la IA ni a las instrucciones.
 
 ## Estructura del repositorio
 
@@ -59,5 +64,6 @@ homestaging-dw/
 ├── 03-etl/                   transformaciones y jobs de Pentaho                   (Bryan)
 ├── 04-app/                   API y frontend del dashboard                         (Jeremy)
 ├── 05-documentacion/         documento general, bitácoras finales y capturas
+├── entrega/                  genera el repositorio de entrega para la docente
 └── scripts/                  utilidades (configurar git, etc.)
 ```

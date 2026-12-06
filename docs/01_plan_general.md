@@ -53,7 +53,7 @@ Fechas propuestas (ajústenlas cuando confirmemos la fecha de entrega con la pro
 | **S2** · 14 al 20 dic | Generador de datos con volumen y datos sucios, **entregar base poblada** | **Entregar DDL del DW** (dims, hechos, FK, `dim_tiempo`, roles) | Limpieza y carga de dimensiones con SCD 2 | KPIs de resumen, tendencias y servicios |
 | **S3** · 21 al 27 dic | Script de cambios para histórico, documento de calidad de datos, roles OLTP | Índices, `EXPLAIN ANALYZE` antes/después, plan de respaldo | Carga de hechos, job completo, carga incremental y log | Clientes, diseñadoras, artículos y cobranza; filtros y drill-down |
 | **S4** · 28 dic al 3 ene | Consolidar documento general en APA | Sección de diseño e implementación del documento | Sección ETL con capturas y SQL | Integración de punta a punta, guía de la interfaz, demo |
-| **Entrega** | Bitácora final | Bitácora final | Bitácora final | Bitácora final + presentación |
+| **Entrega** | Bitácora final | Bitácora final | Bitácora final | Bitácora final, presentación y repositorio de entrega |
 
 ### Entregas para el equipo (lo que otros esperan de ti)
 
@@ -79,7 +79,14 @@ En la semana 4 Jeremy hace la prueba completa en una máquina limpia, en este or
 
 Si algo falla, se abre un *issue* asignado al dueño de esa carpeta.
 
-## 6. Cómo queda el repositorio al final
+## 6. Entrega a la docente
+
+La docente no ve este repositorio. En la semana 4 se genera desde `main` un repositorio
+aparte, `homestaging-dw-entrega`, solo con el resultado: código, scripts, ETL, app, documento
+general, bitácoras y registro diario. Se conservan los commits y sus autores; no pasan las
+instrucciones, las guías ni lo de prueba. El proceso completo está en `entrega/README.md`.
+
+## 7. Cómo queda el repositorio de trabajo al final
 
 ```
 homestaging-dw/
@@ -111,6 +118,7 @@ homestaging-dw/
 │   ├── api/                          Express + pg
 │   ├── web/                          React + Vite
 │   └── sql/                          esquema bi: vistas y vistas materializadas
+├── entrega/                          proceso para generar el repositorio de entrega
 └── 05-documentacion/
     ├── secciones/                    la parte de cada uno
     ├── capturas/
