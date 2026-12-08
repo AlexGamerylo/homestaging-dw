@@ -1,0 +1,17 @@
+#!/bin/sh
+# Revisa el mensaje de commit del proyecto:
+# 1) quita firmas automáticas de asistentes (Co-Authored-By, "Generated with", etc.)
+# 2) exige una primera línea de máximo 72 caracteres
+f="$1"
+tmp="$f.tmp"
+grep -v -i -E '^[[:space:]]*(co-authored-by:|generated with|generado con)' "$f" \
+  | grep -v -i -E 'claude\.com/claude-code|noreply@anthropic\.com|🤖' > "$tmp"
+mv "$tmp" "$f"
+
+primera=$(grep -v '^#' "$f" | sed '/^[[:space:]]*$/d' | head -n 1)
+largo=$(printf '%s' "$primera" | wc -m | tr -d ' ')
+if [ "$largo" -gt 72 ]; then
+  echo "Mensaje de commit muy largo ($largo caracteres). Usa una línea corta, máximo 72." >&2
+  exit 1
+fi
+exit 0

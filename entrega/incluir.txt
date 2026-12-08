@@ -1,0 +1,24 @@
+# Qué pasa al repositorio de entrega (formato de git filter-repo --paths-from-file).
+# Una ruta por línea. "regex:" usa expresiones regulares de Python.
+# "==>" renombra, pero NO incluye: la ruta original debe estar también en su propia línea.
+# Lo que no esté aquí NO se entrega: AGENTS.md, CLAUDE.md, GEMINI.md, PROMPT_INICIAL.md,
+# docs/, equipo/*/INSTRUCCIONES.md, .github/, .githooks/, entrega/ (menos el README de entrega).
+
+# Carpetas técnicas, sin las subcarpetas dev/ ni la referencia del Parcial 1
+regex:^(01-oltp|02-dw|03-etl|04-app)/(?!(.*/)?dev/)(?!referencia/)
+
+# Documentación final, sin borradores de secciones ni el README interno
+regex:^05-documentacion/(?!secciones/)(?!README\.md$)
+
+# Registro diario de cada integrante, movido a la documentación
+regex:^equipo/[^/]+/bitacora\.md$
+regex:^equipo/([^/]+)/bitacora\.md$==>05-documentacion/registro-diario/\1.md
+
+# README propio de la entrega y script de ejecución completa
+entrega/README_ENTREGA.md
+entrega/README_ENTREGA.md==>README.md
+scripts/ejecutar_todo.ps1
+
+# Configuración de Git del proyecto
+.gitignore
+.gitattributes
