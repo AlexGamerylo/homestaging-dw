@@ -45,6 +45,12 @@ CREATE TABLE dw.dim_estado_reserva (
     estado text, origen text
 );
 INSERT INTO dw.dim_estado_reserva (estado_reserva_key) VALUES (-1);
+CREATE INDEX ON dw.dim_empresa (empresa_id, fecha_inicio, fecha_fin);
+CREATE INDEX ON dw.dim_usuario (usuario_id, fecha_inicio, fecha_fin);
+CREATE INDEX ON dw.dim_plan (plan_id, fecha_inicio, fecha_fin);
+CREATE INDEX ON dw.dim_sede (sede_id, fecha_inicio, fecha_fin);
+CREATE INDEX ON dw.dim_contrato (contrato_id);
+CREATE INDEX ON dw.dim_actividad (nombre_actividad);
 CREATE TABLE dw.fact_checkin (
     tiempo_key INTEGER NOT NULL REFERENCES dw.dim_tiempo(tiempo_key),
     usuario_key INTEGER NOT NULL REFERENCES dw.dim_usuario(usuario_key),
