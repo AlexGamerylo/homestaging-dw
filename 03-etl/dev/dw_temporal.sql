@@ -59,7 +59,7 @@ CREATE TABLE dw.fact_checkin (
     plan_key INTEGER NOT NULL REFERENCES dw.dim_plan(plan_key),
     sede_key INTEGER NOT NULL REFERENCES dw.dim_sede(sede_key),
     estado_checkin_key INTEGER NOT NULL REFERENCES dw.dim_estado_checkin(estado_checkin_key),
-    checkin_id uuid unique not null, hora smallint, cantidad int, es_aprobado int, distancia_sede_m int, minutos_confirmacion numeric, tarifa_aplicada_usd numeric(12,4), importe_partner_usd numeric(12,4)
+    checkin_id UUID NOT NULL, UNIQUE (checkin_id, tiempo_key), hora smallint, cantidad int, es_aprobado int, distancia_sede_m int, minutos_confirmacion numeric, tarifa_aplicada_usd numeric(12,4), importe_partner_usd numeric(12,4), CHECK (tarifa_aplicada_usd >= 0)
 );
 CREATE TABLE dw.fact_cobro (
     tiempo_key INTEGER NOT NULL REFERENCES dw.dim_tiempo(tiempo_key),
